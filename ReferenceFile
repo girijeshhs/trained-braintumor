@@ -1,0 +1,8 @@
+You can download this notebook and run on Google Colab directly.
+If you want to use Flask, clone "Runner" and replace model.h5 generated from this file.
+
+GitHub Repositories:
+* [Data Set](https://https://github.com/SartajBhuvaji/Brain-Tumor-Classification-DataSet/)
+* [Website](https://sartajbhuvaji.github.io/Brain-Tumor-Classification-Website/)
+*   [Primary Repo](https://github.com/SartajBhuvaji/Brain-Tumor-Classification-Using-Deep-Learning-Algorithms/tree/master)
+* [Runner](https://github.com/SartajBhuvaji/Brain-Tumor-Classification-Using-Deep-Learning-Algorithms-Runner)
